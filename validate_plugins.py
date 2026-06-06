@@ -466,6 +466,8 @@ def main():
     # Ensure UTF-8 output on Windows
     if sys.platform == 'win32':
         import io
+import utils.transport
+import utils.session
         sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
     # Determine base path
